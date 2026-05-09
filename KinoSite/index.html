@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <title>CINEMA-X | Твій простір кіно</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#020617] text-white font-['Inter']">
+
+    <!-- ШАПКА З ТВОЇМ ЛОГО -->
+    <header class="fixed top-0 w-full z-50 bg-[#020617]/80 backdrop-blur-md border-b border-white/10 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center">
+            <!-- Тут твоє лого. Якщо файлу ще немає, покажеться просто текст -->
+            <img src="logo.png" alt="CINEMA-X" class="h-10 w-auto hover:scale-105 transition shadow-lg" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="hidden text-2xl font-black text-red-600">CINEMA-X</span>
+        </div>
+        <nav class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-widest">
+            <a href="#films" class="hover:text-red-500 transition">Фільми</a>
+            <a href="#series" class="hover:text-red-500 transition">Серіали</a>
+        </nav>
+        <button class="bg-red-600 px-6 py-2 rounded-full font-bold text-sm hover:bg-red-700 transition">УВІЙТИ</button>
+    </header>
+
+    <!-- ГОЛОВНИЙ ЕКРАН -->
+    <section class="relative h-screen flex items-center px-8 md:px-16 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1920" class="absolute inset-0 w-full h-full object-cover opacity-40">
+        <div class="relative z-10 max-w-3xl">
+            <h1 class="text-6xl md:text-8xl font-black mb-6 leading-none uppercase">Кіно твого <br><span class="text-red-600">формату</span></h1>
+            <p class="text-gray-300 text-lg mb-8 max-w-lg">Найкращі релізи, якісна озвучка та жодних обмежень. Почни перегляд прямо зараз.</p>
+           <a href="player.html">
+            <button class="bg-white text-black font-extrabold px-10 py-4 rounded-sm hover:bg-red-600 hover:text-white transition uppercase">
+                Дивитися безкоштовно
+            </button>
+        </a>
+
+    </div>
+</section>
+    <!-- СЕКЦІЯ З ФІЛЬМАМИ -->
+    <main class="px-8 md:px-16 py-16">
+        <div class="flex justify-between items-end mb-10">
+            <h2 class="text-3xl font-bold border-l-4 border-red-600 pl-4 italic">Зараз дивляться</h2>
+            <a href="#" class="text-red-500 text-sm font-bold hover:underline tracking-widest">ВСІ НОВИНКИ →</a>
+        </div>
+
+        <!-- Сітка (Grid) -->
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
+            
+            <!-- Картка 1 -->
+            <a href="player.html" class="group relative rounded-xl overflow-hidden cursor-pointer shadow-2xl transition-transform duration-500 hover:-translate-y-2">
+    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500" class="w-full h-full object-cover aspect-[2/3]">
+    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+    <div class="absolute bottom-0 p-5">
+        <span class="text-[10px] bg-red-600 px-2 py-1 rounded font-bold">HD</span>
+        <h3 class="text-xl font-bold mt-2">Назва Фільму 1</h3>
+        <p class="text-gray-400 text-xs">Бойовик • 2024</p>
+    </div>
+</a>
+
+            <!-- Картка 2 -->
+            <a href="player.html" class="group relative rounded-xl overflow-hidden cursor-pointer shadow-2xl transition-transform duration-500 hover:-translate-y-2">
+    <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=500" class="w-full h-full object-cover aspect-[2/3]">
+    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+    <div class="absolute bottom-0 p-5">
+        <span class="text-[10px] bg-blue-600 px-2 py-1 rounded font-bold">NEW</span>
+        <h3 class="text-xl font-bold mt-2">Назва Фільму 2</h3>
+        <p class="text-gray-400 text-xs">Драма • 2024</p>
+    </div>
+</a>
+
+ <!-- Картка 3 -->
+            <a href="player.html" class="group relative rounded-xl overflow-hidden cursor-pointer shadow-2xl transition-transform duration-500 hover:-translate-y-2">
+    <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=500" class="w-full h-full object-cover aspect-[2/3]">
+    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+    <div class="absolute bottom-0 p-5">
+        <span class="text-[10px] bg-blue-600 px-2 py-1 rounded font-bold">NEW</span>
+        <h3 class="text-xl font-bold mt-2">Назва Фільму 3</h3>
+        <p class="text-gray-400 text-xs">Драма • 2024</p>
+    </div>
+</a>
+
+<!-- Картка 4 -->
+            <a href="player.html" class="group relative rounded-xl overflow-hidden cursor-pointer shadow-2xl transition-transform duration-500 hover:-translate-y-2">
+    <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500" class="w-full h-full object-cover aspect-[2/3]">
+    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+    <div class="absolute bottom-0 p-5">
+        <span class="text-[10px] bg-blue-600 px-2 py-1 rounded font-bold">NEW</span>
+        <h3 class="text-xl font-bold mt-2">Назва Фільму 4</h3>
+        <p class="text-gray-400 text-xs">Драма • 2024</p>
+    </div>
+</a>
+
+<!-- Картка 5 -->
+            <a href="player.html" class="group relative rounded-xl overflow-hidden cursor-pointer shadow-2xl transition-transform duration-500 hover:-translate-y-2">
+    <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500" class="w-full h-full object-cover aspect-[2/3]">
+    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+    <div class="absolute bottom-0 p-5">
+        <span class="text-[10px] bg-blue-600 px-2 py-1 rounded font-bold">NEW</span>
+        <h3 class="text-xl font-bold mt-2">Назва Фільму 5</h3>
+        <p class="text-gray-400 text-xs">Драма • 2024</p>
+    </div>
+</a>
+            <!-- Додай ще такі картки сюди, просто копіюючи блок "Картка" -->
+
+        </div>
+
+        <!-- МІСЦЕ ДЛЯ РЕКЛАМИ -->
+        <div class="mt-20 w-full h-32 bg-white/5 border border-white/10 rounded-2xl flex flex-col items-center justify-center group hover:border-red-500/50 transition">
+            <p class="text-gray-500 text-[10px] tracking-[0.4em] uppercase mb-2">Рекламна інтеграція</p>
+            <div class="text-xl font-light text-gray-400 italic group-hover:text-white transition">Ваш банер міг бути тут</div>
+        </div>
+    </main>
+
+</body>
+</html>

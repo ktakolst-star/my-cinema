@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Перегляд фільму</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white p-10">
+    <a href="index.html" class="text-red-500 mb-5 inline-block">← Назад на головну</a>
+    <h1 class="text-3xl font-bold mb-5">Зараз ви дивитесь фільм</h1>
+    <!-- Тут буде наш плеєр -->
+    <div class="aspect-video bg-gray-900 flex items-center justify-center border border-gray-700">
+        <p class="text-gray-500 italic">Відео завантажується...</p>
+    </div>
+    <script>
+    let timeLeft = 5;
+    const timerElement = document.getElementById('timer');
+    const skipButton = document.getElementById('skip-btn');
+    const adOverlay = document.getElementById('ad-overlay');
+
+    const countdown = setInterval(() => {
+        timeLeft--;
+        timerElement.innerText = timeLeft;
+
+        if (timeLeft <= 0) {
+            clearInterval(countdown);
+            skipButton.innerText = "Пропустити рекламу";
+            skipButton.disabled = false;
+            skipButton.classList.remove('text-gray-400', 'cursor-not-allowed');
+            skipButton.classList.add('text-white', 'bg-red-600', 'border-red-600', 'hover:bg-red-700');
+        }
+    }, 1000);
+
+    skipButton.addEventListener('click', () => {
+        adOverlay.classList.add('opacity-0');
+        setTimeout(() => {
+            adOverlay.remove(); // Видаляємо рекламу зовсім
+        }, 500);
+    });
+</script>
+</body>
+</html>
